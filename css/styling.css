@@ -1,0 +1,324 @@
+
+
+
+*{box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+} 
+img{width: 100%; display: block;}
+section{background-color: #F5F5F5;}
+.scroll-ic{width: 40px; height: 40px; position: fixed; right: 15px; bottom: 15px; 
+background-color: #0078FF;color: white;border-radius: 50%; text-align: center; padding-top: 8px;
+z-index: 40;}
+.scroll-ic:hover{background-color: #0077ffdc;cursor: pointer;transition: 0.5s;}
+
+
+/* header */
+header{ background-image:url(../images/hero-bg.jpg); min-height: 100vh;background-position: center;
+     background-size: cover;}
+header::before{
+    content: "";
+    height:100vh ;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+   
+
+}
+
+.my-link ul li a{color: white; font-size: 1rem; font-weight: 700; margin-inline: 6px; position: relative;}
+
+.my-link ul li a::after{content: '';
+    position: absolute;
+    width: 0px;
+    height: 1px;
+    background-color: white;
+    bottom: 0;
+    left: 7px;
+
+}
+.my-link ul li a:hover::after{
+    content: '';
+    width: 55px;
+    height: 2px;
+    background-color: white;
+    bottom: 0;
+    left: 7px;
+    transition: 0.3s;
+    
+
+}
+
+.my-link .nav-item a:hover{color: white;}
+
+.my-link .nav-item a.active{color: white;}
+h1{position: absolute; top: 42%; left: 50%; transform: translate(-50%,-50%); width: 62.5rem;font-size: 4.5rem;}
+.animation h2::after{
+     content: "|";
+     position: absolute;
+     left:50%;
+     top: 58%;
+     transform: translate(-50%,-50%);
+    animation: typing 10s  infinite;
+    color: white;
+}
+
+@keyframes typing {
+0% {content: "|";}
+  1% {content: "F|";}
+  2% {content: "Fr|";}
+  3% {content: "Fre|";}
+  4% {content: "Frel|";}
+  5% {content: "Frela|";}
+  6% {content: "Frelan|";}
+  7% {content: "Frelanc|";}
+  8% {content: "Frelance|";}
+  9% {content: "Frelancer|";}
+  10% {content: "Frelancer|";}
+  11% {content: "Frelancer|";}
+  12% {content: "Frelance|";}
+  13% {content: "Frelanc|";}
+  14% {content: "Frelan|";}
+15% {content: "Frela|";}
+ 16% {content: "Frel|";}
+  17% {content: "Fre|";}
+  18% {content: "Fr|";}
+  19% {content: "F|";}
+ 20% {content: "|";}
+  21% {content: "P|";}
+  22% {content: "Ph|";}
+  23% {content: "Pho|";}
+  24% {content: "Phot|";}
+  25% {content: "Photo|";}
+   26% {content: "Photog|";}
+  27% {content: "Photogr|";}
+  28% {content: "Photogra|";}
+  29% {content: "Photograp|";}
+ 30% {content: "Photograph|";}
+  31% {content: "Photographe|";}
+  32% {content: "Photographer|";}
+ 33% {content: "Photographer|";}
+ 34% {content: "Photographe|";}
+35% {content: "Photograph|";}
+36% {content: "Photograp|";}
+ 37% {content: "Photogra|";}
+ 38% {content: "Photogr|";}
+ 39% {content: "Photog|";}
+40% {content: "Photo|";}
+ 41% {content: "Phot|";}
+ 42% {content: "Pho|";}
+43% {content: "Ph|";}
+44% {content: "P|";}
+ 45% {content: "|";}
+ 46% {content: "D|";}
+47% {content: "De|";}
+48% {content: "Des|";}
+49% {content: "Desi|";}
+50% {content: "Desig|";}
+51% {content: "Design|";}
+52% {content: "Designe|";}
+53% {content: "Designer|";}
+54% {content: "Designer|";}
+55% {content: "Designe|";}
+56% {content: "Design|";}
+57% {content: "Desig|";}
+58% {content: "Desi|";}
+59% {content: "Des|";}
+60% {content: "De|";}
+61% {content: "D|";}
+62% {content: "|";}
+63% {content: "D|";}
+64% {content: "De|";}
+65% {content: "Dev|";}
+66% {content: "Devo|";}
+67% {content: "Devol|";}
+68% {content: "Devolo|";}
+69% {content: "Develop|";}
+70% {content: "Develope|";}
+71% {content: "Developer|";}
+72% {content: "Developer|";}
+73% {content: "Develope|";}
+74% {content: "Develop|";}
+75% {content: "Develo|";}
+76% {content: "Devel|";}
+77% {content: "Deve|";}
+78% {content: "Dev|";}
+79% {content: "De|";}
+80% {content: "D|";}
+81% {content: "|";}
+ 82% {content: "F|";}
+  83% {content: "Fr|";}
+  84% {content: "Fre|";}
+  85% {content: "Frel|";}
+  86% {content: "Frela|";}
+  87% {content: "Frelan|";}
+  88% {content: "Frelanc|";}
+  89% {content: "Frelance|";}
+  90% {content: "Frelancer|";}
+  91% {content: "Frelancer|";}
+  92% {content: "Frelance|";}
+  93% {content: "Frelanc|";}
+  94% {content: "Frelan|";}
+95% {content: "Frela|";}
+ 96% {content: "Frel|";}
+  97% {content: "Fre|";}
+  98% {content: "Fr|";}
+  99% {content: "F|";}
+  100% {content: "|";}
+}
+.dropdown-menu li a:hover{background-color: transparent; color: #0078FF;}
+/* end header */
+/********************************************************/
+/* about */
+.about{padding-top: 70px; padding-bottom: 70px;background-color: #F5F5F5;}
+.about-sec{background-color: white;box-shadow: 0px 0px 5px rgb(185, 185, 185); padding-bottom: 50px;
+    padding-top: 60px;}
+header h1{font-size: 72px; text-align: center;color: white;}
+.card-text span{font-weight: 600; font-size: 1.125rem;}
+.my-style{border: none;}
+.progress{border-radius: 0%; height: 12px;background-color: #CDE1F8; margin-bottom: 1rem;}
+.left-side{padding-left: 50px;}
+.font-s{font-size: 1.1rem;}
+.about-left p{margin-bottom: 10px;}
+.right-side h5{position: relative;}
+.right-side h5::after{
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    left: 0;
+    bottom: -15px;;
+    background-color: #0078FF;
+}
+.about-img {
+  width: 30%;       
+  height: auto;      
+  display: block;
+  margin-right: 15px;  
+}
+/* end about */
+/********************************************************/
+/* services */
+.head p{position: relative; width: fit-content; margin: auto;}
+.head p::after{ content: '';
+    position: absolute;
+    width: 40px;
+    height: 5px;
+    left: 45%;
+    bottom: -20px;;
+    background-color: #0078FF;
+}
+.my-p-style{color: #4E4E4E;}
+.cards-serv{padding-top: 80px;}
+.cards-serv .col{box-shadow: 13px 8px -10px rgba(0, 0, 0, 0.1) !important;}
+.fs-me{font-size: 48px;}
+.services-sec{padding-block: 30px;}
+.card-icon i{font-size: 40px; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);}
+.card-icon{text-align: center; width: 120px; height: 120px; 
+    border: 10px solid #0078FF ; border-radius: 50%; position: relative; margin: auto; margin-top: 25px;}
+.card-icon:hover{background-color: #0078FF; border:10px solid #CDE1F8; transition: 0.5s; color: white;} 
+.shadow-me{box-shadow:0 13px 8px -10px rgba(0, 0, 0, 0.1); }
+/* end services */
+/*********************************************************/   
+/* icons */
+.icon-sec{padding-top: 20px;}
+.overlay-img{position: relative;background-image: url(../images/post-3.jpg);min-height: 60vh;
+   background-size: cover;background-attachment: scroll;box-shadow:0 13px 8px -10px rgba(0, 0, 0, 0.1); }
+.overlay{background-color: #0077ffc0; position: absolute; right: 0;left: 0; top: 0; bottom: 0;}
+.icon-s{ text-align: center; width: 80px; height: 80px; color: white; 
+    border: 10px solid #CDE1F8 ; border-radius: 50%; margin: auto; margin-top: 70px; margin-bottom:8px; position: relative;}
+.icon-s i{position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); font-size: 25px;}  
+.p-plus{margin-left: 40px;}
+.p-me p{margin-bottom: 0;}
+/* end icons */
+/**********************************************************/
+/* portfolio */
+.card-body p.mine{color: #0078FF; font-weight: 400; font-size: 12.8px;}
+.card-body .mine span{color: RGB(78, 78, 78); font-size: 12.8px; font-weight: 400;}
+.portfolio-sec{padding-top: 65px; padding-bottom: 50px;}
+.port-cards{margin-top: 85px;}
+.port-cards .card{box-shadow:0 13px 8px -10px rgba(0, 0, 0, 0.1); }
+.circle-r{ border: 3px solid #0078FF; border-radius: 50%; padding-inline: 6px; padding-block: 3px;
+margin-right: 10px; cursor: pointer;}
+.circle-r i{font-size: 26px; color: #0078FF; font-weight: 300; text-align: center; padding-top: 2px;}
+/* end portfolio */
+/**********************************************************/
+/* slider */
+.slider-sec{box-shadow:0 13px 8px -10px rgba(0, 0, 0, 0.1);  background-image:url(../images/overlay-bg.jpg); background-position: center; background-size: cover;
+height: 95vh;position: relative;}
+.image-carousel{width: 150px;}
+.image-carousel2{width: 100px;}
+.lay{background-color: #0077ffda;position: absolute;top: 0; bottom: 0; left: 0; right: 0;}
+.carousel-indicators button.my-bt{
+  width: 12px;             
+  height: 12px;            
+  border-radius: 50%;       
+  border: none;            
+  margin: 0 5px;           
+
+}
+/*end slider */
+/************************************************************/
+/* blog */
+.blog-sec{padding-top: 65px; padding-bottom: 60px;}
+.cards-blog{margin-top: 80px;}
+.card-body h5.extra:hover{color: #0078FF; transition: 0.5s; cursor: pointer;}
+.card-body p{color: #4E4E4E;}
+.card-group .card{box-shadow:0 13px 8px -10px rgba(0, 0, 0, 0.1);}
+.blog-img{position: relative;}
+.h-style{border: #0078FF; background-color: #0078FF; width: fit-content; position: absolute; left: 50%; right: 50%; 
+transform: translate(-50%,-50%); color: white; font-size: 11px; padding-block: 8px; padding-inline: 15px; border-radius: 3px;}
+.h-style2{border: #0078FF; background-color: #0078FF; width:100px; position: absolute; left: 50%; right: 50%; 
+transform: translate(-50%,-50%); color: white; font-size: 11px; padding-block: 8px; padding-inline: 15px; border-radius: 3px;}
+.foot-img{width: 30px;}
+.left-type:hover span{color: #0078FF; transition: 0.5s; cursor: pointer;}
+/* end blog */
+/********************************************************/
+/* contact */
+.contact-sec{box-shadow:0 13px 8px -10px rgba(0, 0, 0, 0.1);  background-image:url(../images/overlay-bg.jpg);
+     background-position: center; background-size: cover;
+height: 118vh; position: relative;}
+.lay2{background-color: #0077ffd5;position: absolute;top: 0; bottom: 0; left: 0; right: 0;}
+.contact-body{margin-top: 120px;}
+.head-contact h3{position: relative;}
+.head-contact h3::after{
+    content: '';
+   position: absolute;
+    width: 90px;
+    height: 3px;
+    left: 0;
+    bottom: -12px;
+    background-color: #0078FF; 
+}
+.name input, .email input,
+.subject input,
+ .mytext-area {
+    border-radius: 0;
+    font-size: 14px;
+   
+}
+.word i{color: #0078FF; margin-right: 8px;}
+.my-btn{background-color: #0078FF; color: white; padding-inline:15px; border-radius: 20px; border: 4px solid #0078FF}
+.my-btn:hover{background-color: #0077ffa4; color: white; border: 4px solid #CDE1F8; transition: 0.5s;}
+.icons-end i{border: 3px solid #0078FF; border-radius: 50%; padding: 10px 11px; cursor: pointer;}
+.icons-end i:hover{background-color: #0078FF; border: 3px solid #CDE1F8; transition: 0.5s;}
+/* end contact */
+/****************************************************/
+/* footer */
+.footer-cont{
+    background-color: #0062D3; padding-top: 20px;
+}
+/* end footer */
+
+@media screen and (min-width:250px) and (max-width: 768px){
+.container{width: 540px;}    
+.content-h h1{font-size:48px}
+.card-body{padding-left: 0;}
+.left-side{width: 100%; padding-left: 0;}
+.right-side{width: 100%; }
+.about-sec{padding-left: 20px;}
+.about-left{width: 95%;}
+.icon-sec .media-q{width: 100%;}
+}
